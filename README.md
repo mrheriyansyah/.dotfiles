@@ -48,6 +48,9 @@ Nothing beats style and colorfull text!
 - [Gedit](https://gedit-text-editor.org/)
 GUI text editor
 
+- [MuPDF](https://mupdf.com/)
+lightweight PDF reader
+
 - [Nemo](https://github.com/linuxmint/nemo)
 File browser, use `SUPER_E` to launch.
 
