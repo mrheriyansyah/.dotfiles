@@ -16,6 +16,7 @@ PS1='[\u@\h \W]\$ '
 alias dotfiles='cd ~/.dotfiles'
 alias config='cd ~/.config'
 alias c='clear'
+alias a='php artisan'
 
 # Edit config files
 alias hconf='nvim ~/.config/hypr/hyprland.conf'
@@ -65,3 +66,9 @@ export XMODIFIERS='@im=fcitx'
 # ----------------------------------------------
 
 eval "$(oh-my-posh init bash --config 'takuya')"
+
+# Added by Lerd installer
+export PATH="/home/zivi/.local/bin:$PATH"
+
+# Lerd
+export PATH="/home/zivi/.local/share/lerd/bin:$PATH"
