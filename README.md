@@ -82,12 +82,9 @@ DEVICES_TO_DISABLE_ON_STARTUP="bluetooth"
 I choose [HYPRLAND](hypr.land) as my tiling window manager.
 
 ### Shell
-[Bash](https://www.gnu.org/software/bash/)
+[Fish](fishshell.com)
 
 ### Status Bar
-[Waybar](https://github.com/Alexays/Waybar)
-
-![Waybar](preview/waybar.png)
 
 ### Terminal Emulator
 [Kitty](https://github.com/kovidgoyal/kitty)
@@ -122,7 +119,7 @@ Usage :
 `SUPER_R` to run Rofi.
 
 ### Session Manager
-[uwsm](https://github.com/Vladimir-csp/uwsm)
+[sddm](https://github.com/sddm/sddm) & [caelestia-sddm](https://github.com/ItsABigIgloo/caelestia-sddm) for theming.
 
 ### Logout Menu
 [Wlogout](https://github.com/ArtsyMacaw/wlogout), might replace with custom rofi scripts later.
